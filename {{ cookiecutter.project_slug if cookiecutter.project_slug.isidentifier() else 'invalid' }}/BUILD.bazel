@@ -1,0 +1,12 @@
+load("@rattlex//bazel:rules.bzl", "rattlex_library", "rattlex_test")
+
+rattlex_library(
+    name = "{{ cookiecutter.project_slug }}",
+    deps = ["@rattlex//library/std"],
+)
+
+rattlex_test(
+    name = "{{ cookiecutter.project_slug }}_test",
+    crate = ":{{ cookiecutter.project_slug }}",
+    size = "small",
+)

@@ -1,0 +1,8 @@
+use {{ cookiecutter.project_slug }}::smaller;
+
+#[unconfined]
+fn main() {
+    let result = smaller(42, 7);
+    assert!(result == 7);
+    println!("smaller(42, 7) = {}", result);
+}

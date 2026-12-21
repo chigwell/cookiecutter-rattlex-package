@@ -1,0 +1,13 @@
+from RattlexGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+use Rattlex.{{ cookiecutter.project_slug }}.crate.needs as needs
+from std.Logic use inl, inr
+
+-- Check the return value in both branches of the comparison.
+pub smaller {𝓁} : needs.smaller-needs {𝓁}
+smaller = record {
+  returns = λ known. elim known.if-x-y.branch [ inl way ↦ grind_qf | inr way ↦ grind_qf ];
+}
+
+pub from Rattlex.core.specs.Lemmas.Auto use auto as default_tactic

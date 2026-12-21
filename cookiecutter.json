@@ -1,0 +1,11 @@
+{
+  "project_slug": "example_math",
+  "github_owner": "your-account",
+  "version": "0.1.0",
+  "license": ["MIT", "Apache-2.0"],
+  "_copy_without_render": [
+    ".github/workflows/*.yml",
+    "MODULE.bazel.lock",
+    "examples/consumer/MODULE.bazel.lock"
+  ]
+}

@@ -1,0 +1,6 @@
+module(name = "{{ cookiecutter.project_slug }}", version = "{{ cookiecutter.version }}")
+
+# BEGIN rpack dependencies
+bazel_dep(name = "rattlex")
+local_path_override(module_name = "rattlex", path = "../rattlex/rattlex")
+# END rpack dependencies

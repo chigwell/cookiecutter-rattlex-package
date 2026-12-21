@@ -1,0 +1,13 @@
+{
+  "dependencies": [],
+  "format": 1,
+  "package": {
+    "name": "{{ cookiecutter.project_slug }}",
+    "version": "{{ cookiecutter.version }}"
+  },
+  "packages": {},
+  "toolchain": {
+    "module_sha256": "9f6daf04828909cbfa92815ed3787944604382480e59d50e161c7e75eacabbf1",
+    "path": "../rattlex/rattlex"
+  }
+}

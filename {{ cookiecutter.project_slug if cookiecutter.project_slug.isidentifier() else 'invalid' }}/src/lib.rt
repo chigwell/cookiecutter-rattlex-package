@@ -1,0 +1,10 @@
+/// Return the smaller byte, including when both inputs are equal.
+#[total]
+pub fn smaller(x: u8, y: u8) -> u8
+    ensures { result ≡ specs.minimum x y }
+{
+    if x < y { x } else { y }
+}
+
+#[cfg(test)]
+mod tests;

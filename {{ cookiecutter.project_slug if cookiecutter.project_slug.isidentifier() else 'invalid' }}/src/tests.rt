@@ -1,0 +1,12 @@
+use super::smaller;
+
+#[test]
+fn orders_the_endpoints() {
+    assert!(smaller(0, 255) == 0);
+    assert!(smaller(255, 0) == 0);
+}
+
+#[test]
+fn keeps_equal_inputs() {
+    assert!(smaller(42, 42) == 42);
+}
